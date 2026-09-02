@@ -1,0 +1,4 @@
+curl_cffi>=0.16
+# only for SpiceJet (core/browser.py); everything else is raw HTTP
+# after installing: python -m playwright install webkit
+playwright>=1.60

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/
+.venv/
+
+# presentation assets - keep local, not in the repo
+*.pptx
+*.pdf
